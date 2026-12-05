@@ -114,7 +114,3 @@ If you find this work useful, please consider citing:
   year={2026}
 }
 ```
-## TODO
-
-- [ ] Upload multitask pretraining scripts.
-- [ ] Upload scripts and configs for LIBERO-50.
